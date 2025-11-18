@@ -1,0 +1,5 @@
+{
+  "name": "Clinical PDT Dashboard",
+  "description": "Interactive dashboard for Photobiodynamic Therapy clinical data, protocols, and evidence.",
+  "requestFramePermissions": []
+}
